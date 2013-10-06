@@ -3,5 +3,6 @@
 ### Don't be faggots
 
 
-s0ldierkrazo is a total fag
+Big thanks to Aranclanos for making the game and everything else.
 
+oh yeah and some other guys but nobody cares.
