@@ -1,1 +1,1 @@
-welcome to my penis
+s0ldierkrazo is a total fag
