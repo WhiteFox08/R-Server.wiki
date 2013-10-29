@@ -6,7 +6,6 @@ Full changelog here: [there should be a link of a more crappy-looking changelog 
 ##### 27/10/2013
 ######@Miauw62 updated:
 * You can sit on a photocopier and make copies of your ass. Thanks to Pybro for the sprites!
-* srsly guys were better then goon i promise
 
 ##### 26/10/2013
 ######@JJRcop updated:
