@@ -3,7 +3,7 @@
 ### Don't be faggots
 
 
-Big thanks to Aranclanos for making the game and everything else.
+Big thanks to Aranclanos for making the game and everything else. (this is a joke guys don't take it serious)
 
 oh yeah and some other guys but nobody cares.
 
@@ -11,3 +11,4 @@ oh yeah and some other guys but nobody cares.
 
 [Adding images](https://help.github.com/articles/how-do-i-add-images-to-my-wiki)
 [Adding links](https://help.github.com/articles/how-do-i-add-links-to-my-wiki)
+
