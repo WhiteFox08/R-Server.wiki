@@ -12,3 +12,4 @@ oh yeah and some other guys but nobody cares.
 [Adding images](https://help.github.com/articles/how-do-i-add-images-to-my-wiki)
 [Adding links](https://help.github.com/articles/how-do-i-add-links-to-my-wiki)
 
+![doge](http://i.huffpost.com/gen/1451579/thumbs/o-DOGE-facebook.jpg)
