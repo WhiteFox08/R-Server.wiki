@@ -1,4 +1,4 @@
-''Note: this is a WIP test page.''
+''Note: this page is a test.''
 
 All surgery requires the set of medical tools in the [[Operating Theatre]], along with a table (a surgical table gives no negative results). For the most part, only [[medical doctor]]s and the [[Chief Medical Officer]] can perform advanced surgery.
 
