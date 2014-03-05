@@ -252,7 +252,7 @@ The vast majority of chemicals you will be called on to make. Typically, a small
 |effects = A highly potent stimulant that can heal all damage types, originally derived from Cordrazine. Often used in a wide range of applications.
 }}
 <br>
-[[File:Chemistry_Medical.png]]
+[[http://i.imgur.com/HVJl82N.png]]
 <br>
 
 ===Quik-Guide to Making Medicine===
@@ -495,9 +495,10 @@ These are either pure reactions that typically leave nothing remaining or other 
 |effects = Paralyses people, and makes them appear dead to the most rudimentary of tests. Requires CarpoToxin, which must be harvested from Space Carp (Results in 2 units instead of 15).
 }}
 <br>
-[[File:Chemistry_Science.png]]
+[[http://i.imgur.com/CU7tZYU.png]]
 <br>
-[[Category:Guides]]
 
 == Beyond the Dispenser ==
 Just because it isn't found in the dispenser or the guide above doesn't mean you can't use it! Holy water, slime cores and plenty of other things can provide limitless fun for an enterprising and curious chemist.
+
+[[Category:Guides]]
