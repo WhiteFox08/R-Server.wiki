@@ -19,8 +19,8 @@ __TOC__
 
 ==Images==
 ===Full Detail Map===
-MetaStation v39E, updated 2013/02/27. '''[https://dl.dropboxusercontent.com/u/858120/Static/SS13/MetaStation/14-02-28%2016-26%20MSv39E.png (HD Image)]  [https://dl.dropboxusercontent.com/u/858120/Static/SS13/MetaStation/14-02-27%2016-36%20MetaStation.v39E.Merged.dmm.zip (.dmm)]'''
-[[https://dl.dropboxusercontent.com/u/858120/Static/SS13/MetaStation/14-02-28%2016-26%20MSv39E.png]]
+MetaStation v39G, updated 2013/03/19. '''[https://dl.dropboxusercontent.com/u/858120/Static/SS13/MetaStation/14-03-19%2011-12%20MSv39G.png (HD Image)]  [https://dl.dropboxusercontent.com/u/858120/Static/SS13/MetaStation/14-03-19%2011-34%20MetaStation.v39G.Merged.dmm.zip (.dmm)]'''
+[[https://dl.dropboxusercontent.com/u/858120/Static/SS13/MetaStation/14-03-19%2011-12%20MSv39G.png]]
 
 ===Simplified Map===
 Updated 2013/12/03. '''[https://dl.dropboxusercontent.com/u/858120/Static/SS13/MetaStation/13-12-03%2012-43%20MSv38N%20Simplified%20Map.png (HD Image)]'''
@@ -43,28 +43,30 @@ BoxStation (Black) and MetaStation (Green).
 * Once compiled, run the resulting BYOND executable (.dmb) as  you would normally.
 
 ==Issue Tracker==
-''Updated 2014/02/27. Please report any new issues or give feedback [http://www.ss13.eu/phpbb/viewtopic.php?f=6&t=358 here.]''
+''Updated 2014/03/19. Please report any new issues or give feedback [http://www.ss13.eu/phpbb/viewtopic.php?f=6&t=358 here.]''
 *<del>[https://dl.dropboxusercontent.com/u/858120/Static/SS13/MetaStation/13-09-14%20Unexpected%20Fun.png Unexpected fun]</del> - Shouldn't happen again.
 *No other known issues.
 
 
 ==Planned Changes==
-''Updated 2014/02/27. For more development info or to suggest changes, click [http://www.ss13.eu/phpbb/viewtopic.php?f=6&t=358 here.]''
+''Updated 2014/03/19. For more development info or to suggest changes, click [http://www.ss13.eu/phpbb/viewtopic.php?f=6&t=358 here.]''
 ===Simple===
+*Add NO2 flooding system to the prison?
+*Add dedicated firefighting rooms to maint.
+*Add more blast doors to toxins and xenobiology controllable from the RD office for added safety?
 *Add a tiny bit of maint to virology, accessible from space, allowing anyone with an emag and coffee to get in more easily.
 *Add a few minor loot spawners to armory which spawn regular officer gear.
-*Add morgue-slab to brig infirmary?
 *Add conveyor to medbay for body delivery?
 *Add some rare spawns / nice things to maint bar?
 *Add more modern borg statues to the AI sat?
 *Add shutters to the chemistry lab?
+*Check the department tags on all request consoles - head offices appear under assistance, chaplain's office under supplies?
+*Reduce amount of green-colour tiles in medbay.
 *Replace the garden with many small ones around the station, with public machines outside botany.
 *Give detective SecHUD and sec belt?
 *Give cargo sec office better view of lobby?
 ===Medium===
-*Switch gulag shuttle and execution, connect execution and perma into a better cohesive unit.
 *Add some small things to explore in space.
-*Make a better docking area for the prison camp shuttle.
 *Make a horizontal emergency shuttle.
 *Make a mini-maint in virology for easier sabotage?
 *Switch CMO and genetics locations for more centralised healing area in medbay?
@@ -82,6 +84,42 @@ BoxStation (Black) and MetaStation (Green).
 {| class="wikitable"
 |-
 ! Version !! Changelog
+|-
+! scope="row" | [https://dl.dropboxusercontent.com/u/858120/Static/SS13/MetaStation/14-03-19%2011-34%20MetaStation.v39G.Merged.dmm.zip v39G] <br>(19/03/2014)
+|| 
+*Overhauled the labor shuttle and prisoner education rooms, their locations are switched and improved.
+*Added more interesting filler items to the medbay and research lobbies.
+*Added donk pockets to the prison and all break rooms.
+*Added sink to the cargo warehouse.
+*Added a cleanbot to security backroom storage (Mopfficer Sweepsky).
+*Added a cleanbot to medbay backroom storage (Scrubs, MD).
+*Added three sheets of plasma to virology again.
+*Added big sunglasses to the lawyer's office, only one pair though.
+*Added a variety of newscasters and entertainment monitors to various areas.
+*Added various suits and assistant formal wear to the dorm wardrobes.
+*Added a few more suits to the laundry area.
+*Added a few spare GPS units around the station.
+*Added an intercom behind the bar.
+*Moved sink in robotics, in the surgery section.
+*Renamed NanoTrasen cleanbot to Cleanbot Exhibit.
+*Removed extra cell charger in cargo bay on the rack by the desk.
+|-
+! scope="row" | [https://dl.dropboxusercontent.com/u/858120/Static/SS13/MetaStation/14-03-06%20MetaStation.v39F.Merged.dmm.zip v39F] <br>(06/03/2014)
+|| 
+*Added a poncho and sombrero to maint.
+*Added missing request console to engineering.
+*Added barricades to the mining smelter as in a recent box update.
+*Added mining GPSs to the mining outpost as in a recent box update.
+*Added a multi-tool to telescience.
+*Added a labeller to mining outpost EVA room.
+*Altered brig infirmary somewhat, adding a morgue tray.
+*Fixed various overlapping-objects issues on opposite sides of walls.
+*Gave detective access to the maint. door in firing range.
+*Made surgery observation public-access.
+*Made Sergeant Araneus vulnerable to oxygen deprivation, and CO2/toxins damage.
+*Removed sleeper console on mining.
+*Removed rogue hydroponics tray from the research lobby.
+*Updated cell paths so map compiles again.
 |-
 ! scope="row" | [https://dl.dropboxusercontent.com/u/858120/Static/SS13/MetaStation/14-02-27%2016-36%20MetaStation.v39E.Merged.dmm.zip v39E] <br>(27/02/2014)
 || 
@@ -103,53 +141,48 @@ BoxStation (Black) and MetaStation (Green).
 *Removed shower behind cloning console.
 *Replaced chemmaster with condimaster in maint. medbay.
 *Rearranged armory - flashers are now at the sides so they get pushed around less.
-|-
-! scope="row" | [https://dl.dropboxusercontent.com/u/858120/Static/SS13/MetaStation/14-02-15%2015-40%20MetaStation.v39D.Merged.dmm.zip v39D] <br>(15/02/2014)
-|| 
-*Fixed issues preventing map compiling.
-*Fixed securitron pathing issues, and added lockers, dorms, recreation area and court to their patrol route.
-*Fixed windows behind cryo tube showing through it.
-*Fixed shooting range access being detective only.
-*Fixed hazard stripe placement in maint east of botany.
-*Fixed boxing ring name on glass door in the fitness shower.
-*Added fire alarms to the dorms, locker room, and holodeck.
-*Added two animal pens to the garden, containing a cow and two chickens.
-*Added a hydroponics tray to the medbay, research and engineering break rooms and the cargo warehouse.
-*Updated all R&D, robotics, and telescience consoles and machines to their current box version to try and get them to start linked.
-*Moved CMO privacy shutters button to top-left corner of their office.
-*Removed blind-spot at research division entrance
-|-
-! scope="row" | [https://dl.dropboxusercontent.com/u/858120/Static/SS13/MetaStation/14-02-11%2017-10%20MetaStation.v39C.Merged.dmm.zip v39C] <br>(11/02/2014)
-|| 
-*Fixed issues preventing map compiling.
-*Updated nuke op shuttle and base to current version.
-*Replaced the dining area in the maltese falcon with a gambling den.
-*Altered the layout of botany so it's easier to tend more plants.
-*Altered securitron pathing around engineer to avoid maint use.
-*Added random spawners to maintenance which spawn trash or grilles.
-*Added a loot spawner to the gambling area in the bar which has a 1/3 chance to spawn a russian revolver.
-*Added a gun spawner to the armory, spawning one gun a round, mainly stetchkins, sometimes combat shotguns, very rarely deagles or metabas.
-*Added fire extinguishers to the dorms and locker room.
-*Added a practice bomb to the armory.
-*Added a mirror to genetics.
-*Added arrow tiles to the mint input and output.
-*Added a morgue-tray to robotics
-*Added a news broadcaster to the CMO's office.
-*Added a news broadcaster to the cargo office.
-*Added Sergeant prefix to HoS' spider's name.
-*Added privacy shutters to the CMO, RD, and CE offices.
-*Added brig entrance flasher button to warden's office and rearranged it somewhat.
-*Moved newscaster and AI message console closer to AI so they hear messages from them.
-*Moved meson scanners and flashlights on racks at the mining camp to the top of the pile so they're easier to see.
-*Removed two windows from the CE office to the starboard primary corridor.
-*Removed all sleeper consoles.
-*Gave the detective firing range access.
 |}
 
 ===Version 3xx===
 {| class="mw-collapsible mw-collapsed wikitable"
 |-
 ! Version !! Changelog
+|-
+! scope="row" | [https://dl.dropboxusercontent.com/u/858120/Static/SS13/MetaStation/14-03-19%2011-34%20MetaStation.v39G.Merged.dmm.zip v39G] <br>(19/03/2014)
+|| 
+*Overhauled the labor shuttle and prisoner education rooms, their locations are switched and improved.
+*Added more interesting filler items to the medbay and research lobbies.
+*Added donk pockets to the prison and all break rooms.
+*Added sink to the cargo warehouse.
+*Added a cleanbot to security backroom storage (Mopfficer Sweepsky).
+*Added a cleanbot to medbay backroom storage (Scrubs, MD).
+*Added three sheets of plasma to virology again.
+*Added big sunglasses to the lawyer's office, only one pair though.
+*Added a variety of newscasters and entertainment monitors to various areas.
+*Added various suits and assistant formal wear to the dorm wardrobes.
+*Added a few more suits to the laundry area.
+*Added a few spare GPS units around the station.
+*Added an intercom behind the bar.
+*Moved sink in robotics, in the surgery section.
+*Renamed NanoTrasen cleanbot to Cleanbot Exhibit.
+*Removed extra cell charger in cargo bay on the rack by the desk.
+|-
+! scope="row" | [https://dl.dropboxusercontent.com/u/858120/Static/SS13/MetaStation/14-03-06%20MetaStation.v39F.Merged.dmm.zip v39F] <br>(06/03/2014)
+|| 
+*Added a poncho and sombrero to maint.
+*Added missing request console to engineering.
+*Added barricades to the mining smelter as in a recent box update.
+*Added mining GPSs to the mining outpost as in a recent box update.
+*Added a multi-tool to telescience.
+*Added a labeller to mining outpost EVA room.
+*Altered brig infirmary somewhat, adding a morgue tray.
+*Fixed various overlapping-objects issues on opposite sides of walls.
+*Gave detective access to the maint. door in firing range.
+*Made surgery observation public-access.
+*Made Sergeant Araneus vulnerable to oxygen deprivation, and CO2/toxins damage.
+*Removed sleeper console on mining.
+*Removed rogue hydroponics tray from the research lobby.
+*Updated cell paths so map compiles again.
 |-
 ! scope="row" | [https://dl.dropboxusercontent.com/u/858120/Static/SS13/MetaStation/14-02-27%2016-36%20MetaStation.v39E.Merged.dmm.zip v39E] <br>(27/02/2014)
 || 
