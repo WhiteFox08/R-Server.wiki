@@ -19,8 +19,8 @@ __TOC__
 
 ==Images==
 ===Full Detail Map===
-MetaStation v39G, updated 2013/03/19. '''[https://dl.dropboxusercontent.com/u/858120/Static/SS13/MetaStation/14-03-19%2011-12%20MSv39G.png (HD Image)]  [https://dl.dropboxusercontent.com/u/858120/Static/SS13/MetaStation/14-03-19%2011-34%20MetaStation.v39G.Merged.dmm.zip (.dmm)]'''
-[[https://dl.dropboxusercontent.com/u/858120/Static/SS13/MetaStation/14-03-19%2011-12%20MSv39G.png]]
+MetaStation v39H.II, updated 2013/03/22. '''[https://dl.dropboxusercontent.com/u/858120/Static/SS13/MetaStation/14-03-22%2011-45%20MSv39H.png (HD Image)]  [https://dl.dropboxusercontent.com/u/858120/Static/SS13/MetaStation/14-03-22%2015-22%20MetaStation.v39H.II.Merged.dmm.zip (.dmm)]'''
+[[https://dl.dropboxusercontent.com/u/858120/Static/SS13/MetaStation/14-03-22%2011-45%20MSv39H.png]]
 
 ===Simplified Map===
 Updated 2013/12/03. '''[https://dl.dropboxusercontent.com/u/858120/Static/SS13/MetaStation/13-12-03%2012-43%20MSv38N%20Simplified%20Map.png (HD Image)]'''
@@ -43,13 +43,13 @@ BoxStation (Black) and MetaStation (Green).
 * Once compiled, run the resulting BYOND executable (.dmb) as  you would normally.
 
 ==Issue Tracker==
-''Updated 2014/03/19. Please report any new issues or give feedback [http://www.ss13.eu/phpbb/viewtopic.php?f=6&t=358 here.]''
+''Updated 2014/03/22. Please report any new issues or give feedback [http://www.ss13.eu/phpbb/viewtopic.php?f=6&t=358 here.]''
 *<del>[https://dl.dropboxusercontent.com/u/858120/Static/SS13/MetaStation/13-09-14%20Unexpected%20Fun.png Unexpected fun]</del> - Shouldn't happen again.
 *No other known issues.
 
 
 ==Planned Changes==
-''Updated 2014/03/19. For more development info or to suggest changes, click [http://www.ss13.eu/phpbb/viewtopic.php?f=6&t=358 here.]''
+''Updated 2014/03/22. For more development info or to suggest changes, click [http://www.ss13.eu/phpbb/viewtopic.php?f=6&t=358 here.]''
 ===Simple===
 *Add NO2 flooding system to the prison?
 *Add dedicated firefighting rooms to maint.
@@ -84,6 +84,16 @@ BoxStation (Black) and MetaStation (Green).
 {| class="wikitable"
 |-
 ! Version !! Changelog
+|-
+! scope="row" | [https://dl.dropboxusercontent.com/u/858120/Static/SS13/MetaStation/14-03-22%2015-22%20MetaStation.v39H.II.Merged.dmm.zip v39H.II] <br>(22/03/2014)
+|| 
+v39H
+*Added the gravity generator, just above engineering. It's more vulnerable than on Box.
+*Rearranged the incinerator room so the turbine computer works, also added a camera to monitor the vent.
+*Added three tear gas grenades to the armory.
+*Fixed some layout issues above the mining dock.
+v39H.II:
+*Fixed missing air alarm in the incinerator room.
 |-
 ! scope="row" | [https://dl.dropboxusercontent.com/u/858120/Static/SS13/MetaStation/14-03-19%2011-34%20MetaStation.v39G.Merged.dmm.zip v39G] <br>(19/03/2014)
 || 
@@ -120,33 +130,22 @@ BoxStation (Black) and MetaStation (Green).
 *Removed sleeper console on mining.
 *Removed rogue hydroponics tray from the research lobby.
 *Updated cell paths so map compiles again.
-|-
-! scope="row" | [https://dl.dropboxusercontent.com/u/858120/Static/SS13/MetaStation/14-02-27%2016-36%20MetaStation.v39E.Merged.dmm.zip v39E] <br>(27/02/2014)
-|| 
-*Fixed issues preventing the map from compiling.
-*Fixed double-layer of windows on top-left of AI satellite.
-*Fixed blast door appearing below conveyor in disposals (hopefully).
-*Updated mining to the new version, slightly modified with transport pipes and the mint.
-*Updated R&D to include the new ore-dropoff closet.
-*Added buttons outside the shutters for gateway, teleporter, and EVA, to allow emagging.
-*Added a disposal unit to engineering foyer.
-*Added a freezer to toxins (provisionally).
-*Added an ID-locked closet in the evidence room, accessible by armory-level or detective-level IDs.
-*Added a spare syringe to the brig infirmary.
-*Added wirecutters to warden's room.
-*Added a tiny chapel garden.
-*Added more salt and pepper to the bar area.
-*Added a single 8-use AI liquid dispenser to the AI upload (provisionally).
-*Moved barman's disposals unit back to behind the bar, rahter than in his storeroom.
-*Removed shower behind cloning console.
-*Replaced chemmaster with condimaster in maint. medbay.
-*Rearranged armory - flashers are now at the sides so they get pushed around less.
 |}
 
 ===Version 3xx===
 {| class="mw-collapsible mw-collapsed wikitable"
 |-
 ! Version !! Changelog
+|-
+! scope="row" | [https://dl.dropboxusercontent.com/u/858120/Static/SS13/MetaStation/14-03-22%2015-22%20MetaStation.v39H.II.Merged.dmm.zip v39H.II] <br>(22/03/2014)
+|| 
+v39H
+*Added the gravity generator, just above engineering. It's more vulnerable than on Box.
+*Rearranged the incinerator room so the turbine computer works, also added a camera to monitor the vent.
+*Added three tear gas grenades to the armory.
+*Fixed some layout issues above the mining dock.
+v39H.II:
+*Fixed missing air alarm in the incinerator room.
 |-
 ! scope="row" | [https://dl.dropboxusercontent.com/u/858120/Static/SS13/MetaStation/14-03-19%2011-34%20MetaStation.v39G.Merged.dmm.zip v39G] <br>(19/03/2014)
 || 
