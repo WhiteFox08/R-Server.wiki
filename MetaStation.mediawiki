@@ -19,8 +19,13 @@ __TOC__
 
 ==Images==
 ===Full Detail Map===
-MetaStation v39I, updated 2013/03/23. '''[https://dl.dropboxusercontent.com/u/858120/Static/SS13/MetaStation/14-03-23%2014-31%20MSv39I.png (HD Image)]  [https://dl.dropboxusercontent.com/u/858120/Static/SS13/MetaStation/14-03-23%2014-36%20MetaStation.v39I.Merged.dmm.zip (.dmm)]'''
+MetaStation v39K, updated 2013/04/05. '''[https://dl.dropboxusercontent.com/u/858120/Static/SS13/MetaStation/14-04-05%2014-27%20MSv39%20v39K.png (HD Image)]  [https://dl.dropboxusercontent.com/u/858120/Static/SS13/MetaStation/14-03-23%2014-36%20MetaStation.v39I.Merged.dmm.zip (.dmm)]'''
+
 [[https://dl.dropboxusercontent.com/u/858120/Static/SS13/MetaStation/14-03-23%2014-31%20MSv39I.png]]
+
+===Wires and Pipes===
+MetaStation v39K, updated 2013/04/05. '''[https://dl.dropboxusercontent.com/u/858120/Static/SS13/MetaStation/14-04-05%2014-27%20MSv39%20v39K%20Wires%20and%20Pipes.png (HD Image)] 
+[[https://dl.dropboxusercontent.com/u/858120/Static/SS13/MetaStation/14-04-05%2014-27%20MSv39%20v39K%20Wires%20and%20Pipes.png]]
 
 ===Simplified Map===
 Updated 2013/12/03. '''[https://dl.dropboxusercontent.com/u/858120/Static/SS13/MetaStation/13-12-03%2012-43%20MSv38N%20Simplified%20Map.png (HD Image)]'''
@@ -43,17 +48,19 @@ BoxStation (Black) and MetaStation (Green).
 * Once compiled, run the resulting BYOND executable (.dmb) as  you would normally.
 
 ==Issue Tracker==
-''Updated 2014/03/23. Please report any new issues or give feedback [http://www.ss13.eu/phpbb/viewtopic.php?f=6&t=358 here.]''
+''Updated 2014/04/05. Please report any new issues or give feedback [http://www.ss13.eu/phpbb/viewtopic.php?f=6&t=358 here.]''
 *<del>[https://dl.dropboxusercontent.com/u/858120/Static/SS13/MetaStation/13-09-14%20Unexpected%20Fun.png Unexpected fun]</del> - Shouldn't happen again.
+*Some areas, including primary tool storage and the mini sec area below the gulag shuttle, count as in maint for some reason and so lose access restrictions on doors, which flash, during emergency maint all-access.
+*There are suggestions the AI is too fortified.
 *No other known issues.
 
 
 ==Planned Changes==
-''Updated 2014/03/23. For more development info or to suggest changes, click [http://www.ss13.eu/phpbb/viewtopic.php?f=6&t=358 here.]''
+''Updated 2014/04/05. For more development info or to suggest changes, click [http://www.ss13.eu/phpbb/viewtopic.php?f=6&t=358 here.]''
 ===Simple===
-*Add NO2 flooding system to the prison.
 *Add dedicated firefighting rooms to maint.
 *Add a few minor loot spawners to armory which spawn regular officer gear.
+*Fix irregulaties when all-access maint. is declared - this opens doors around primary tool storage, including the sec backroom.
 *Check the department tags on all request consoles - head offices appear under assistance, chaplain's office under supplies?
 *Replace the garden with many small ones around the station, with public machines outside botany.
 ===Medium===
@@ -77,6 +84,34 @@ BoxStation (Black) and MetaStation (Green).
 |-
 ! Version !! Changelog
 |-
+! scope="row" | [https://dl.dropboxusercontent.com/u/858120/Static/SS13/MetaStation/14-04-05%2014-27%20MetaStation.v39K.dmm.zip v39K] <br>(05/04/2014)
+|| 
+*Added a lot more helpful gear and wall mounted flashers to the emergency shuttle.
+*Added some seclites to the map.
+*Added the new HoS wardrobe locker, replacing their filing cabinet.
+*Added an arcade to the mining break room.
+*Added alternative backpacks to virology, chemistry, botany, and science lockers.
+*Added (provisionally) a security camera monitor to the security post at the departure lounge.
+*Added (provisionally) biohazard doors to toxins and xenobiology, independently toggleable from the RD's office.
+*Added (provisionally) a borg charger to the escape shuttle, along with some tools for repairs.
+*Added AI holopads to botany, lower xenobiology, EVA, virology, and the gravity generator.
+*Added an extra pair of magboots and an extra jetpack to EVA.
+*Added spare gambling table parts to barman's backroom gear closet.
+*Anchored the secure evidence locker to the ground for added security.
+*Dirtied up tiles in maintenance a little to make it look more derelict.
+*Enlarged the departure lounge security post so one prisoner can be buckle-cuffed to a chair there.
+*Fixed a number of maintenance doors not unlocking correctly when all-access is declared.
+*Fixed green medbay at mining - it is now blue, too.
+*Fixed odd naming of smoke spellbook.
+*Fixed missing wiring to the electrified grille windows top-left of the wall surrounding the AI upload module.
+*Moved the cargo status screen over the window outside mining one tile left.
+*Named the doors to the Maltese Falcon Casino correctly.
+*Removed the syndicate space suit from the abandoned mining outpost as it was used to escape the gulag.
+*Removed alternative jumpsuits from some wardrobes as they didn't have proper sprites
+*Replaced the sleeper in the gulag with some bruise packs and a health analyzer to discourage escapes.
+*Replaced shuttle doors with the new real airlock variants.
+*Stopped the AI Upload starting bolted - if it should be, the AI can do this.
+|-
 ! scope="row" | [https://dl.dropboxusercontent.com/u/858120/Static/SS13/MetaStation/14-03-23%2014-36%20MetaStation.v39I.Merged.dmm.zip v39I] <br>(23/03/2014)
 || 
 *Fixed path issue with medbay sign preventing compile.
@@ -97,31 +132,40 @@ v39H
 *Fixed some layout issues above the mining dock.
 v39H.II:
 *Fixed missing air alarm in the incinerator room.
-|-
-! scope="row" | [https://dl.dropboxusercontent.com/u/858120/Static/SS13/MetaStation/14-03-19%2011-34%20MetaStation.v39G.Merged.dmm.zip v39G] <br>(19/03/2014)
-|| 
-*Overhauled the labor shuttle and prisoner education rooms, their locations are switched and improved.
-*Added more interesting filler items to the medbay and research lobbies.
-*Added donk pockets to the prison and all break rooms.
-*Added sink to the cargo warehouse.
-*Added a cleanbot to security backroom storage (Mopfficer Sweepsky).
-*Added a cleanbot to medbay backroom storage (Scrubs, MD).
-*Added three sheets of plasma to virology again.
-*Added big sunglasses to the lawyer's office, only one pair though.
-*Added a variety of newscasters and entertainment monitors to various areas.
-*Added various suits and assistant formal wear to the dorm wardrobes.
-*Added a few more suits to the laundry area.
-*Added a few spare GPS units around the station.
-*Added an intercom behind the bar.
-*Moved sink in robotics, in the surgery section.
-*Renamed NanoTrasen cleanbot to Cleanbot Exhibit.
-*Removed extra cell charger in cargo bay on the rack by the desk.
 |}
 
 ===Version 3xx===
 {| class="mw-collapsible mw-collapsed wikitable"
 |-
 ! Version !! Changelog
+|-
+! scope="row" | [https://dl.dropboxusercontent.com/u/858120/Static/SS13/MetaStation/14-04-05%2014-27%20MetaStation.v39K.dmm.zip v39K] <br>(05/04/2014)
+|| 
+*Added a lot more helpful gear and wall mounted flashers to the emergency shuttle.
+*Added some seclites to the map.
+*Added the new HoS wardrobe locker, replacing their filing cabinet.
+*Added an arcade to the mining break room.
+*Added alternative backpacks to virology, chemistry, botany, and science lockers.
+*Added (provisionally) a security camera monitor to the security post at the departure lounge.
+*Added (provisionally) biohazard doors to toxins and xenobiology, independently toggleable from the RD's office.
+*Added (provisionally) a borg charger to the escape shuttle, along with some tools for repairs.
+*Added AI holopads to botany, lower xenobiology, EVA, virology, and the gravity generator.
+*Added an extra pair of magboots and an extra jetpack to EVA.
+*Added spare gambling table parts to barman's backroom gear closet.
+*Anchored the secure evidence locker to the ground for added security.
+*Dirtied up tiles in maintenance a little to make it look more derelict.
+*Enlarged the departure lounge security post so one prisoner can be buckle-cuffed to a chair there.
+*Fixed a number of maintenance doors not unlocking correctly when all-access is declared.
+*Fixed green medbay at mining - it is now blue, too.
+*Fixed odd naming of smoke spellbook.
+*Fixed missing wiring to the electrified grille windows top-left of the wall surrounding the AI upload module.
+*Moved the cargo status screen over the window outside mining one tile left.
+*Named the doors to the Maltese Falcon Casino correctly.
+*Removed the syndicate space suit from the abandoned mining outpost as it was used to escape the gulag.
+*Removed alternative jumpsuits from some wardrobes as they didn't have proper sprites
+*Replaced the sleeper in the gulag with some bruise packs and a health analyzer to discourage escapes.
+*Replaced shuttle doors with the new real airlock variants.
+*Stopped the AI Upload starting bolted - if it should be, the AI can do this.
 |-
 ! scope="row" | [https://dl.dropboxusercontent.com/u/858120/Static/SS13/MetaStation/14-03-23%2014-36%20MetaStation.v39I.Merged.dmm.zip v39I] <br>(23/03/2014)
 || 
