@@ -8,16 +8,16 @@
 
 
 
-+ ### gas mixtures datums
++ ### Gas Mixtures Datums
 
-+ ### setup preferences preview image
++ ### Setup Preferences Preview Image
 
-+ ### powernets
++ ### Powernets
 
-+ ### gamemode and roundstart code
++ ### Gamemode and Roundstart code
 
-+ ### emotes
++ ### Emotes
 
-+ ### radios
++ ### Radios
 
-+ ### atmos machinery
++ ### Atmos Machinery
