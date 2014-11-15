@@ -8,10 +8,10 @@ Needs major refactoring, mostly rewriting procs to be object-oriented. Expand ca
 
 
 
--gas mixtures datums
--setup preferences preview image
--powernets
--gamemode and roundstart code
--emotes
--radios
--atmos machinery
+*gas mixtures datums
+*setup preferences preview image
+*powernets
+*gamemode and roundstart code
+*emotes
+*radios
+*atmos machinery
