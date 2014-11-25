@@ -1,6 +1,0 @@
-+ ### Telescience
-
-+ ### pAI
-
-
-
