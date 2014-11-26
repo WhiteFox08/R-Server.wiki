@@ -13,7 +13,6 @@
 + ### Mecha
 
 + ### Cargo
-    Or at least remove the QM job and add an extra cargo tech slot
-    Or open extra QM job slots so people stop treating the QM as a head of staff
+    At least remove the QM job and add an extra cargo tech slot, or we should open extra QM job slots so people stop treating the QM as a head of staff
 
 + ### Medbay
