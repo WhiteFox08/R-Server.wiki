@@ -23,3 +23,5 @@
 + ### Atmos Machinery
 
 + ### Spells
+
++ ### Ninja equipment
