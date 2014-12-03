@@ -1,11 +1,4 @@
 # TGSTATION 13 PROJECT WIKI
-## THIS IS A TEST
-### Don't be faggots
-
-
-Big thanks to Aranclanos for making the game and everything else. (this is a joke guys don't take it serious)
-
-oh yeah and some other guys but nobody cares.
 
 [[Example Changelog Link|example-changelog]]
 
