@@ -15,7 +15,9 @@
 
 + ### Grab intent
 
++ ### Detective
 
++ ### Cult
 
 
 
