@@ -1,6 +1,6 @@
 ''This page is a test.''
 
-This guide will primarily be useful for [[Chemist|chemists]] but may come in handy to any player and especially [[Traitor|traitors]].
+This guide will primarily be useful for chemists but may come in handy to any player and especially traitors.
 
 == Chemicals ==
 You have all sorts of things here, and can make so much. You can make medicines, foam, flash powder, poisons, space lube, window hardener, and so much more. The limit on combinations is a limit that exists only in your creativity (and the game engine). Be sure to be careful though, mixing the wrong chemicals can be bad for your health and please make sure you know what a chemical does before you use it. Experiment at your own risk.
@@ -12,99 +12,99 @@ Most pure chemicals are lethal or will cause heavy toxin damage if injected or i
 ! style='background-color:#B452CD;' width='230px'|Description
 ! style='background-color:#B452CD;' width='230px'|Notes
 |-
-|{{anchor|aluminum}}'''Aluminum'''
+|'''Aluminium'''
 | A silvery white and ductile member of the boron group of chemical elements.
 | 
 |-
-|{{anchor|carbon}}'''Carbon'''
+|'''Carbon'''
 | A highly stable element found in organics.
 | 
 |-
-|{{anchor|chlorine}}'''Chlorine'''
+|'''Chlorine'''
 | A noxious gas.
 | 
 |-
-|{{anchor|ethanol}}'''Ethanol'''
+|'''Ethanol'''
 | A well-known alcohol with a variety of applications.
 | Do not drink unless seeking pure drunkatude.
 |-
-|{{anchor|fluorine}}'''Fluorine'''
+|'''Fluorine'''
 | A highly reactive chemical element.
 | 
 |-
-|{{anchor|gold}}'''Gold'''
+|'''Gold'''
 | A dark yellow, dense, valuable conductive metal. Often used in electronics.
 | Must acquire from the mines!
 |-
-|{{anchor|hydrogen}}'''Hydrogen'''
-| A colorless, odorless, nonmetallic, tasteless, highly combustible diatomic gas.
+|'''Hydrogen'''
+| A colourless, odourless, non-metallic, tasteless, highly combustible diatomic gas.
 | 
 |-
-|{{anchor|iron}}'''Iron'''
+|'''Iron'''
 | A metallic element, reacts with oxygen.
-| Cures certain diseases. May be worthwhile to create a pill bottle of this. Also used in certain [[Barman|alcoholic concoctions.]]
+| Cures certain diseases. May be worthwhile to create a pill bottle of this. Also used in certain alcoholic concoctions.
 |-
-|{{anchor|lithium}}'''Lithium'''
+|'''Lithium'''
 | A soft, silver metallic element.
 | 
 |-
-|{{anchor|mercury}}'''Mercury'''
+|'''Mercury'''
 | A liquid metal.
 | Poisonous, do not inject or swallow.
 |-
-|{{anchor|nitrogen}}'''Nitrogen'''
-| A colorless, odorless, tasteless gas. 
+|'''Nitrogen'''
+| A colourless, odourless, tasteless gas. 
 | 
 |-
-|{{anchor|oxygen}}'''Oxygen'''
-| A colorless, odorless gas.
+|'''Oxygen'''
+| A colourless, odourless gas.
 |
 |-
-|{{anchor|phosphorus}}'''Phosphorus'''
+|'''Phosphorus'''
 | A highly reactive element, glows on contact with oxygen.
 | 
 |-
-|{{anchor|plasma}}'''[[Plasma]]'''
+|'''Plasma'''
 | Liquefied plasma.
 | Highly dangerous when ingested, must acquire from the mines.
 |-
-|{{anchor|potassium}}'''Potassium'''
+|'''Potassium'''
 | A soft, low-melting solid that can easily be cut with a knife. Reacts violently with water.
 | Mixing with water will cause this to explode.
 |-
-|{{anchor|radium}}'''Radium'''
+|'''Radium'''
 | Radium is an alkaline earth metal. It is extremely radioactive.
 | Deals out radiation damage, and will raise the radiation level of the subject it is used on.
 |-
-|{{anchor|silicon}}'''Silicon'''
-| A tetravalent metalloid, silicon is less reactive than its chemical analog carbon. 
+|'''Silicon'''
+| A tetravalent metalloid, silicon is less reactive than its chemical analogue carbon. 
 | 
 |-
-|{{anchor|silver}}'''Silver'''
+|'''Silver'''
 | A white, valuable conductive metal. Often used in harmonic wiring.
 | Must acquire from the mines!
 |-
-|{{anchor|sodium}}'''Sodium'''
+|'''Sodium'''
 | A light, silver-coloured metal. So soft it can be cut with a knife and highly reactive.
 |
 |-
-|{{anchor|sugar}}'''Sugar'''
-| The organic compound commonly known as table sugar and sometimes called saccharose. This white, odorless, crystalline powder has a pleasing, sweet taste.
+|'''Sugar'''
+| The organic compound commonly known as table sugar and sometimes called sucrose. This white, odourless, crystalline powder has a pleasing, sweet taste.
 | 
 |-
-|{{anchor|sulphur}}'''Sulphur'''
+|'''Sulphur'''
 | A foul smelling non-metallic crystalline element.
 | 
 |-
-|{{anchor|sulphuric acid}}'''Sulphuric Acid'''
+|'''Sulphuric Acid'''
 | A strong mineral acid with the molecular formula H<sub>2</sub>SO<sub>4</sub>.
 | Very dangerous, do not splash on faces, eat, or inject people with this.
 |-
-|{{anchor|uranium}}'''Uranium'''
-| A black, incredibly dense, slightly radioactive, actinide. Often used in its depleted state in military ballistics and heavy armor.
+|'''Uranium'''
+| A black, incredibly dense, slightly radioactive, actinide. Often used in its depleted state in military ballistics and heavy armour.
 | Must acquire from the mines, radioactive!
 |-
-|{{anchor|water}}'''Water'''
+|'''Water'''
 | A ubiquitous chemical substance that is composed of hydrogen and oxygen.
 | Also known as Dihydrogen Monoxide. Put out toxin fires with this.
 |-
@@ -113,104 +113,104 @@ Most pure chemicals are lethal or will cause heavy toxin damage if injected or i
 ==Formulas==
 These are some sample formulas for you chemists out there, ask about in game to learn more!  Experimentation can be dangerous, or rewarding.
 
-Pharmaceutical chemicals can usually be identified by a light pink-ish color.
+Pharmaceutical chemicals can usually be identified by a light pink-ish colour.
 
 === Medicine ===
 
-The vast majority of chemicals you will be called on to make. Typically, a small amount of each should be kept on hand. Assuming the medical team is not incompetent, they should be able to [[beyond the impossible|keep everyone alive]] and quite healthy with your assistance.
+The vast majority of chemicals you will be called on to make. Typically, a small amount of each should be kept on hand. Assuming the medical team is not incompetent, they should be able to keep everyone alive and quite healthy with your assistance.
 
 {| class="wikitable" style="width:50%" border="1" cellspacing="0" cellpadding="2"
 ! style='background-color:#B452CD;' width='150px'|Chemical
 ! style='background-color:#B452CD;' width='230px'|Formula
 ! style='background-color:#B452CD;' width='230px'|Effects
 |-
-|chemical = {{anchor|Alkysine}}Alkysine
-|formula =  1 part [[Anti-Toxin]], 1 part Chlorine, 1 part Nitrogen
-|effects = Lessens the damage to neurological tissue, effective even after catastrophic injury. Used for treating brain damage (Results in 2 units instead of 3).
+|'''Alkysine'''
+|1 part Anti-Toxin, 1 part Chlorine, 1 part Nitrogen
+|Lessens the damage to neurological tissue, effective even after catastrophic injury. Used for treating brain damage (Results in 2 units instead of 3).
 |-
-|chemical = {{anchor|Anti-Toxin}}{{anchor|Dylovene}}Anti-Toxin <br>a.k.a. Dylovene
-|formula = 1 part Nitrogen, 1 part Potassium, 1 part Silicon
-|effects = A broad-spectrum anti-toxin, which treats toxin damage in the blood stream. It is also known as Dylovene.
+|'''Anti-Toxin <br>a.k.a. Dylovene'''
+|1 part Nitrogen, 1 part Potassium, 1 part Silicon
+|A broad-spectrum anti-toxin, which treats toxin damage in the blood stream. It is also known as Dylovene.
 |-
-|chemical = {{anchor|Arithrazine}}Arithrazine
-|formula =  1 part [[Hyronalin]], 1 part Hydrogen 
-|effects = A very unstable medication used to treat the most extreme cases of radiation poisoning. May cause some internal damage to the patient, but such damage is easily treatable.
+|'''Arithrazine'''
+|1 part Hyronalin, 1 part Hydrogen 
+|A very unstable medication used to treat the most extreme cases of radiation poisoning. May cause some internal damage to the patient, but such damage is easily treatable.
 |-
-|chemical = {{anchor|Bicaridine}}Bicaridine
-|formula = 1 part [[Inaprovaline]], 1 part Carbon
-|effects = An analgesic which is highly effective at treating brute damage. It is useful for stabilizing people who have been severely beaten, as well as treating less life-threatening injuries.
+|'''Bicaridine'''
+|1 part Inaprovaline, 1 part Carbon
+|An analgesic which is highly effective at treating brute damage. It is useful for stabilizing people who have been severely beaten, as well as treating less life-threatening injuries.
 |-
-|chemical = {{anchor|Cryoxadone}}Cryoxadone
-|formula = 1 part [[Dexalin]], 1 part Oxygen, 1 part Water, 
-|effects = Required for the proper function of cryogenics. It heals all types of damage (including clone damage) very swiftly, but only when in a very cold environment.
+|'''Cryoxadone'''
+|1 part Dexalin, 1 part Oxygen, 1 part Water, 
+|Required for the proper function of cryogenics. It heals all types of damage (including clone damage) very swiftly, but only when in a very cold environment.
 |-
-|chemical = {{anchor|Clonexadone}}Clonexadone
-|formula = 1 part [[Cryoxadone]], 1 part Sodium, 5 units [[Plasma]] (catalyst)
-|effects = A stronger version of Cryoxadone. It heals all types of damage but as an added bonus, heals clone damage 3x faster than Cryoxadone, but only when in a very cold environment. Useful for speed cloning.
+|'''Clonexadone'''
+|1 part Cryoxadone, 1 part Sodium, 5 units Plasma (catalyst)
+|A stronger version of Cryoxadone. It heals all types of damage but as an added bonus, heals clone damage 3x faster than Cryoxadone, but only when in a very cold environment. Useful for speed cloning.
 |-
-|chemical = {{anchor|Rezadone}}Rezadone
-|formula = 1 part [[Cryptobiolin]], 1 part carpotoxin, 1 part copper
-|effects = A powder derived from fish toxin, this substance can effectively treat genetic damage in humanoids, though excessive consumption has side effects.
+|'''Rezadone'''
+|1 part Cryptobiolin, 1 part carpotoxin, 1 part copper
+|A powder derived from fish toxin, this substance can effectively treat genetic damage in humanoids, though excessive consumption has side effects.
 |-
-|chemical = {{anchor|Dermaline}}Dermaline
-|formula = 1 part [[Kelotane]], 1 part Oxygen, 1 part Phosphorus
-|effects = A chemical, which is more effective at treating burns damage than kelotone. Is administered with a syringe or pill.
+|'''Dermaline'''
+|1 part Kelotane, 1 part Oxygen, 1 part Phosphorus
+|A chemical, which is more effective at treating burns damage than kelotone. Is administered with a syringe or pill.
 |-
-|chemical = {{anchor|Dexalin}}Dexalin
-|formula = 2 part Oxygen, 5 units [[Plasma]] (catalyst)
-|effects = Used for treating oxygen deprivation. In most cases where it is likely to be needed, the strength of Dexalin Plus will probably be more useful (Results in 1 unit instead of 2).
+|'''Dexalin'''
+|2 part Oxygen, 5 units Plasma (catalyst)
+|Used for treating oxygen deprivation. In most cases where it is likely to be needed, the strength of Dexalin Plus will probably be more useful (Results in 1 unit instead of 2).
 |-
-|chemical = {{anchor|Dexalin Plus}}Dexalin Plus
-|formula = 1 part [[Dexalin]], 1 part Carbon, 1 part Iron
+|'''Dexalin Plus'''
+|1 part Dexalin, 1 part Carbon, 1 part Iron
 |effects = Used in treatment of extreme cases of oxygen deprivation. It immediately counters all oxygen loss, which is hugely useful in many circumstances.
 |-
-|chemical = {{anchor|Ethylredoxrazine}}Ethylredoxrazine
-|formula = 1 part [[Anti-Toxin]], 1 part Carbon, 1 part Oxygen
-|effects = Neutralises alcohol in the blood stream. Though it is commonly needed, it is rarely requested.
+|'''Ethylredoxrazine'''
+|1 part Anti-Toxin, 1 part Carbon, 1 part Oxygen
+|Neutralises alcohol in the blood stream. Though it is commonly needed, it is rarely requested.
 |-
-|chemical = {{anchor|Hyperzine}}Hyperzine
-|formula =  1 part Phosphorous, 1 part Sugar, 1 part Sulphur
-|effects = A highly effective, long lasting muscle stimulant. It allows greater freedom of movement in bulky clothing although it has the side effect of causing some twitching.
+|'''Hyperzine'''
+|1 part Phosphorous, 1 part Sugar, 1 part Sulphur
+|A highly effective, long lasting muscle stimulant. It allows greater freedom of movement in bulky clothing although it has the side effect of causing some twitching.
 |-
-|chemical = {{anchor|Hyronalin}}Hyronalin
-|formula = 1 part [[Anti-Toxin]], 1 part Radium 
-|effects = A weak treatment for radiation damage. Considered to be useful mainly for genetic modification, where it reduces radiation levels, and thus the chance of genetic mutations.
+|'''Hyronalin'''
+|1 part Anti-Toxin, 1 part Radium 
+|A weak treatment for radiation damage. Considered to be useful mainly for genetic modification, where it reduces radiation levels, and thus the chance of genetic mutations.
 |-
-|chemical = {{anchor|Imidazoline}}Imidazoline
-|formula = 1 part [[Anti-Toxin]], 1 part Carbon, 1 part Hydrogen
-|effects = Effective in treating eye trauma. It heals damage caused by physical or chemical trauma, though it is ineffective in treating genetic defects in the eyes (Results in 2 units instead of 3).
+|'''Imidazoline'''
+|1 part Anti-Toxin, 1 part Carbon, 1 part Hydrogen
+|Effective in treating eye trauma. It heals damage caused by physical or chemical trauma, though it is ineffective in treating genetic defects in the eyes (Results in 2 units instead of 3).
 |-
-|chemical = {{anchor|Inaprovaline}}Inaprovaline
-|formula = 1 part Carbon, 1 part Oxygen, 1 part Sugar
-|effects = Inaprovaline is a synaptic stimulant and cardiostimulant. Commonly used to stabilize patients- it stops the rate of decline in a patient's body if it has reached 0% or lower.
+|'''Inaprovaline'''
+|1 part Carbon, 1 part Oxygen, 1 part Sugar
+|Inaprovaline is a synaptic stimulant and cardio-stimulant. Commonly used to stabilize patients- it stops the rate of decline in a patient's body if it has reached 0% or lower.
 |-
-|chemical = {{anchor|Kelotane}}Kelotane
-|formula = 1 part Carbon, 1 part Silicon 
-|effects = Treats burn damage effectively, preventing microbial growth and vastly speeding up healing of even full thickness burns.
+|'''Kelotane'''
+|1 part Carbon, 1 part Silicon 
+|Treats burn damage effectively, preventing microbial growth and vastly speeding up healing of even full thickness burns.
 |-
-|chemical = {{anchor|Leporazine}}Leporazine
-|formula = 1 part Copper, 1 part Silicon, 5 units [[Plasma]] (catalyst)
-|effects = This keeps a patient's body temperature stable. High doses can allow short periods of unprotected EVA.
+|'''Leporazine'''
+|1 part Copper, 1 part Silicon, 5 units Plasma (catalyst)
+|This keeps a patient's body temperature stable. High doses can allow short periods of unprotected EVA.
 |-
-|chemical = {{anchor|Lipozine}}Lipozine
-|formula = 1 part [[Sodium Chloride]], 1 part Ethanol, 5 units Radium
-|effects = Speeds up the patient's metabolism to reduce body fat at a rapid rate.
+|'''Lipozine'''
+|1 part Sodium Chloride, 1 part Ethanol, 5 units Radium
+|Speeds up the patient's metabolism to reduce body fat at a rapid rate.
 |-
-|chemical = {{anchor|Ryetalyn}}Ryetalyn
-|formula = 1 part [[Arithrazine]], 1 part Carbon
-|effects = Repairs all genetic defects, restoring a patient to an ideal state. May be useful if genetics is unable to function properly.
+|'''Ryetalyn'''
+|1 part Arithrazine, 1 part Carbon
+|Repairs all genetic defects, restoring a patient to an ideal state. May be useful if genetics is unable to function properly.
 |-
-|chemical = {{anchor|Spaceacillin}}Spaceacillin
-|formula = 1 part [[Cryptobiolin]], 1 part [[Inaprovaline]]
-|effects = A theta-lactam antibiotic. A common and very useful medicine, effective against many diseases likely to be encountered in space.
+|'''Spaceacillin'''
+|1 part Cryptobiolin, 1 part Inaprovaline
+|A theta-lactam antibiotic. A common and very useful medicine, effective against many diseases likely to be encountered in space.
 |-
-|chemical = {{anchor|Synaptizine}}Synaptizine
-|formula = 1 part Lithium, 1 part Sugar, 1 part Water
-|effects = Used as part of a cure for [[GBS]]. It removes Mindbreaker Toxin (faster than anti-toxin) and lowers the duration of paralysis, stunned, weakened, drowsyness and hallucinations. Has a chance to deal a small amount of toxic damage.
+|'''Synaptizine'''
+|1 part Lithium, 1 part Sugar, 1 part Water
+|Used as part of a cure for GBS. It removes Mindbreaker Toxin (faster than anti-toxin) and lowers the duration of paralysis, stunned, weakened, drowsyness and hallucinations. Has a chance to deal a small amount of toxic damage.
 |-
-|chemical = {{anchor|Tricordrazine}}Tricordrazine
-|formula = 1 part [[Anti-Toxin]], 1 part [[Inaprovaline]]
-|effects = A highly potent stimulant that can heal all damage types, originally derived from Cordrazine. Often used in a wide range of applications.
+|'''Tricordrazine'''
+|1 part Anti-Toxin, 1 part Inaprovaline
+|A highly potent stimulant that can heal all damage types, originally derived from Cordrazine. Often used in a wide range of applications.
 |}
 
 [[http://i.imgur.com/HVJl82N.png]]
@@ -227,35 +227,35 @@ All reagents are to be added in the order shown. Some may require splitting via 
 |-
 |'''Bicaridine'''
 | 10u Oxygen, 10u Sugar, 40u Carbon
-| Results in 60u [[#Bicaridine|Bicaridine]].
+| Results in 60u Bicaridine.
 |-
 |'''Dermaline'''
 | 10u Carbon, 10u Silicon, 20u Oxygen, 20u Phosphorus
-| Results in 60u [[#Dermaline|Dermaline]].
+| Results in 60u Dermaline.
 |-
 |'''Ryetalyn'''
 | 5u Nitrogen, 5u Silicon, 5u Potassium, 15u Radium, 30u Hydrogen, 40u Carbon
-| Results in 20u [[#Arithrazine|Arithrazine]], and 80u [[#Ryetalyn|Ryetalyn]].
+| Results in 20u Arithrazine, and 80u Ryetalyn.
 |-
 |'''Tricordrazine'''
 | 10u Carbon, 10u Oxygen, 10u Sugar, 10u Nitrogen, 10u Potassium, 10u Silicon
-| Results in 60u [[#Tricordrazine|Tricordrazine]].
+| Results in 60u Tricordrazine.
 |-
 |'''Dexalin Plus'''
-| One bar of [[Plasma]](20u), 40u Oxygen, 20u Iron, 20u Carbon
-| Results in 60u [[#Dexalin Plus|Dexalin Plus]] and 20u [[#Plasma|Plasma]].
+| One bar of Plasma(20u), 40u Oxygen, 20u Iron, 20u Carbon
+| Results in 60u Dexalin Plus and 20u Plasma.
 |-
 |'''Clonexadone'''
-| One bar of [[Plasma]](20u), 20u Oxygen, 10u Water, 10u Oxygen, 30u Sodium
-| Results in 60u [[#Clonexadone|Clonexadone]] and 20u [[#Plasma|Plasma]].
+| One bar of Plasma(20u), 20u Oxygen, 10u Water, 10u Oxygen, 30u Sodium
+| Results in 60u Clonexadone and 20u Plasma.
 |-
 |'''More Clonexadone'''
 | 5u liquid plasma, 20u Oxygen, 20u Water, 20u Oxygen, 30u Sodium, 5u Oxygen, 15u Sodium
-| Results in 90u [[#Clonexadone|Clonexadone]] and 5u [[#Plasma|Plasma]].
+| Results in 90u Clonexadone and 5u Plasma.
 |-
 |'''Imidazoline'''
 | 10u Nitrogen, 10u Silicon, 10u Potassium, 30u Carbon, 30u Hydrogen
-| Results in 60u [[#Imidazoline|Imidazoline]].
+| Results in 60u Imidazoline.
 |}
 <br>
 
@@ -268,133 +268,133 @@ These are either pure reactions that typically leave nothing remaining or other 
 ! style='background-color:#B452CD;' width='230px'|Formula
 ! style='background-color:#B452CD;' width='230px'|Effects
 |-
-|chemical = {{anchor|Ammonia}}Ammonia
-|formula = 3 parts Hydrogen, 1 part Nitrogen
-|effects = An effective fertilizer which is better than what is available to the botanist initially, though it isn't as powerful as [[Diethylamine]] (Results in 3 units instead of 4).
+|'''Ammonia'''
+|3 parts Hydrogen, 1 part Nitrogen
+|An effective fertilizer which is better than what is available to the botanist initially, though it isn't as powerful as Diethylamine (Results in 3 units instead of 4).
 |-
-|chemical = {{anchor|Chloral Hydrate}}Chloral Hydrate
-|formula = 3 parts Chlorine, 1 part Ethanol, 1 part Water
-|effects = A powerful sedative which causes death in doses around 30 units (Results in 1 units instead of 5).
+|'''Chloral Hydrate'''
+|3 parts Chlorine, 1 part Ethanol, 1 part Water
+|A powerful sedative which causes death in doses around 30 units (Results in 1 units instead of 5).
 |-
-|chemical = {{anchor|Condensed Capsaicin}}Condensed Capsaicin
-|formula = 1 part [[Capsaicin Oil]], 5 parts Ethanol
-|effects = A chemical agent used for self-defense and in police work (Results in 5 units instead of 6).
+|'''Condensed Capsaicin'''
+|1 part Capsaicin Oil, 5 parts Ethanol
+|A chemical agent used for self-defence and in police work (Results in 5 units instead of 6).
 |-
-|chemical = {{anchor|Cryptobiolin}}Cryptobiolin
-|formula = 1 part Oxygen, 1 part Potassium, 1 part Sugar
-|effects = Causes confusion and dizziness. This is essential to make Spaceacillin.
+|'''Cryptobiolin'''
+|1 part Oxygen, 1 part Potassium, 1 part Sugar
+|Causes confusion and dizziness. This is essential to make Spaceacillin.
 |-
-|chemical = {{anchor|Diethylamine}}Diethylamine
-|formula = 1 part [[Ammonia]], 1 part Ethanol
-|effects = A very potent fertilizer.
+|'''Diethylamine'''
+|1 part Ammonia, 1 part Ethanol
+|A very potent fertilizer.
 |-
-|chemical = {{anchor|EMP}}EMP
+|'''EMP'''
 |formula =  1 part Iron, 1 part Uranium
-|effects = This reacts immediately on mixing, it creates a large electromagnetic pulse which affects all electronical devices; very useful for causing chaos.
+|effects = This reacts immediately on mixing, it creates a large electromagnetic pulse which affects all electronic devices; very useful for causing chaos.
 |-
-|chemical = {{anchor|Explosion}}Explosion
-|formula = 1 part Potassium, 1 part Water
-|effects = This explodes immediately on mixing, which may knock you over or even kill you. Only useful in grenade production.
+|'''Explosion'''
+|1 part Potassium, 1 part Water
+|This explodes immediately on mixing, which may knock you over or even kill you. Only useful in grenade production.
 |-
-|chemical = {{anchor|Flash Powder}}Flash Powder
-|formula = 1 part Aluminium, 1 part Potassium, 1 part Sulphur 
-|effects = Creates a flash similar to that of a flashbang immediately on mixing. Only useful in grenade production.
+|'''Flash Powder'''
+|1 part Aluminium, 1 part Potassium, 1 part Sulphur 
+|Creates a flash similar to that of a flashbang immediately on mixing. Only useful in grenade production.
 |-
-|chemical = {{anchor|Foaming Agent}}Foaming Agent
-|formula = 1 part Hydrogen, 1 part Lithium
-|effects = Makes foam such as that required in metal foam grenades (Results in 1 unit instead of 2).
+|'''Foaming Agent'''
+|1 part Hydrogen, 1 part Lithium
+|Makes foam such as that required in metal foam grenades (Results in 1 unit instead of 2).
 |-
-|chemical = {{anchor|Foam Surfactant}}Foam Surfactant
-|formula = 2 parts Carbon, 2 parts Fluorine, 1 part Sulphuric Acid
-|effects = Creates a large cloud of foam when mixed with an equal amount of water.
+|'''Foam Surfactant'''
+|2 parts Carbon, 2 parts Fluorine, 1 part Sulphuric Acid
+|Creates a large cloud of foam when mixed with an equal amount of water.
 |-
-|chemical = {{anchor|Glycerol}}Glycerol
-|formula = 3 parts Corn Oil, 1 part Sulphuric Acid
-|effects = Requires blended corn, so thus help from the botanist. This is only useful in other reactions (Results in 1 unit instead of 4).
+|'''Glycerol'''
+|3 parts Corn Oil, 1 part Sulphuric Acid
+|Requires blended corn, so thus help from the botanist. This is only useful in other reactions (Results in 1 unit instead of 4).
 |-
-|chemical = {{anchor|Impedrezene}}Impedrezene
-|formula = 1 part Mercury, 1 part Oxygen, 1 part Sugar
-|effects = A narcotic that impedes one's ability by slowing down the higher brain cell functions. Causes massive brain damage (Results in 2 units instead of 3).
+|'''Impedrezene'''
+|1 part Mercury, 1 part Oxygen, 1 part Sugar
+|A narcotic that impedes one's ability by slowing down the higher brain cell functions. Causes massive brain damage (Results in 2 units instead of 3).
 |-
-|chemical = {{anchor|Lexorin}}Lexorin
-|formula = 1 part Hydrogen, 1 part Nitrogen, 1 part [[Plasma]]
-|effects = Temporarily stops respiration and causes tissue damage. Large doses are fatal, and will cause people to pass out very quickly.
+|'''Lexorin'''
+|1 part Hydrogen, 1 part Nitrogen, 1 part Plasma
+|Temporarily stops respiration and causes tissue damage. Large doses are fatal, and will cause people to pass out very quickly.
 |-
-|chemical = {{anchor|Metal Foam}}Metal Foam
-|formula = 3 parts Iron/Aluminium, 1 part [[Foaming Agent]], 1 part [[Polytrinic Acid]]
-|effects = Creates lightweight metal foam walls. These can be easily torn through, but may be useful for plugging hull breaches. Can be made with either iron or aluminium.
+|'''Metal Foam'''
+|3 parts Iron/Aluminium, 1 part Foaming Agent, 1 part Polytrinic Acid
+|Creates lightweight metal foam walls. These can be easily torn through, but may be useful for plugging hull breaches. Can be made with either iron or aluminium.
 |-
-|chemical = {{anchor|Mindbreaker Toxin}}Mindbreaker Toxin
-|formula = 1 part [[Anti-toxin]], 1 part Hydrogen, 1 part Silicon
-|effects = A potent hallucinogenic compound that is illegal under space law. Formerly known as LSD, but was renamed so people understand that it is not a "fun time".
+|'''Mindbreaker Toxin'''
+|1 part Anti-toxin, 1 part Hydrogen, 1 part Silicon
+|A potent hallucinogenic compound that is illegal under space law. Formerly known as LSD, but was renamed so people understand that it is not a "fun time".
 |-
-|chemical = {{anchor|Napalm}}Napalm
-|formula = 1 part Aluminium, 1 part [[Plasma]], 1 part Sulphuric Acid
-|effects = Creates a large fire immediately on mixing. Only useful for grenades (Results in 1 unit instead of 3).
+|'''Napalm'''
+|1 part Aluminium, 1 part Plasma, 1 part Sulphuric Acid
+|Creates a large fire immediately on mixing. Only useful for grenades (Results in 1 unit instead of 3).
 |-
-|chemical = {{anchor|Nitroglycerin}}Nitroglycerin
-|formula = 1 part [[Glycerol]], 1 part [[Polytrinic Acid]], 1 part Sulphuric Acid
-|effects = A heavy, colourless, oily, explosive liquid obtained by nitrating glycerol. Explodes immediately on mixing (Results in 2 units instead of 3).
+|'''Nitroglycerin'''
+|1 part Glycerol, 1 part Polytrinic Acid, 1 part Sulphuric Acid
+|A heavy, colourless, oily, explosive liquid obtained by nitrating glycerol. Explodes immediately on mixing (Results in 2 units instead of 3).
 |-
-|chemical = {{anchor|Plant-B-Gone}}Plant-B-Gone
-|formula = 1 part Toxin, 4 parts Water
-|effects = A potent herbicide which is useful to replace the limited supply the botanist starts with.
+|'''Plant-B-Gone'''
+|1 part Toxin, 4 parts Water
+|A potent herbicide which is useful to replace the limited supply the botanist starts with.
 |-
-|chemical = {{anchor|Plasma Solidification}}Plasma Solidification
-|formula = 20 parts [[Plasma]], 5 parts Iron, 5 parts Frost Oil
-|effects = Solidifies a large amount of [[plasma]] into a bar.
+|'''Plasma Solidification'''
+|20 parts Plasma, 5 parts Iron, 5 parts Frost Oil
+|Solidifies a large amount of plasma into a bar.
 |-
-|chemical = {{anchor|Polytrinic Acid}}Polytrinic Acid
-|formula = 1 part Chlorine, 1 part Potassium, 1 part Sulphuric Acid
-|effects = A highly caustic and dangerous substance. Keep away from faces and valuable equipment. Used in some other recipes.
+|'''Polytrinic Acid'''
+|1 part Chlorine, 1 part Potassium, 1 part Sulphuric Acid
+|A highly caustic and dangerous substance. Keep away from faces and valuable equipment. Used in some other recipes.
 |-
-|chemical = {{anchor|Sleep Toxin}}Sleep Toxin
-|formula = 1 part [[Chloral Hydrate]], 4 parts Sugar
-|effects = Not at potent as its preceding chemical, merely makes you narcoleptic rather than comatose.
+|'''Sleep Toxin'''
+|1 part Chloral Hydrate, 4 parts Sugar
+|Not at potent as its preceding chemical, merely makes you narcoleptic rather than comatose.
 |-
-|chemical = {{anchor|Smoke}}Smoke
-|formula = 1 part Phosporous, 1 part Potassium, 1 part Sugar 
-|effects = This creates a large cloud of smoke that will take on the properties of everything (if anything) in the container of the reaction. Very useful if you want to make a chloral hydrate smoke grenade for riot control.
+|'''Smoke'''
+|1 part Phosphorous, 1 part Potassium, 1 part Sugar 
+|This creates a large cloud of smoke that will take on the properties of everything (if anything) in the container of the reaction. Very useful if you want to make a chloral hydrate smoke grenade for riot control.
 |-
-|chemical = {{anchor|Sodium Chloride}}Sodium Chloride
-|formula = 1 part Chlorine, 1 part Sodium
-|effects = Commonly known as salt, Sodium Chloride is often used to  season food.
+|'''Sodium Chloride'''
+|1 part Chlorine, 1 part Sodium
+|Commonly known as salt, Sodium Chloride is often used to  season food.
 |-
-|chemical = {{anchor|Space Cleaner}}Space Cleaner
-|formula = 1 part [[Ammonia]], 1 part Water
-|effects = This is able to clean almost all surfaces of almost anything that may dirty them. The janitor is likely to appreciate refills.
+|'''Space Cleaner'''
+|1 part Ammonia, 1 part Water
+|This is able to clean almost all surfaces of almost anything that may dirty them. The janitor is likely to appreciate refills.
 |-
-|chemical = {{anchor|Space Drugs}}Space Drugs
-|formula = 1 part Lithium, 1 part Mercury, 1 part Sugar, 
-|effects = An illegal compound which induces a number of effects such as loss of balance and visual artefacts.
+|'''Space Drugs'''
+|1 part Lithium, 1 part Mercury, 1 part Sugar, 
+|An illegal compound which induces a number of effects such as loss of balance and visual artefacts.
 |-
-|chemical = {{anchor|Space Lube}}Space Lube
-|formula = 1 part Oxygen, 1 part Silicon, 1 part Water 
-|effects = Space Lube is a high performance lubricant intended for maintenance of extremely complex mechanical equipment (Results in 4 units instead of 3).
+|'''Space Lube'''
+|1 part Oxygen, 1 part Silicon, 1 part Water 
+|Space Lube is a high performance lubricant intended for maintenance of extremely complex mechanical equipment (Results in 4 units instead of 3).
 |-
-|chemical = {{anchor|Sterilizine}}Sterilizine
-|formula = 1 part [[Anti-Toxin]], 1 part Chlorine, 1 part Ethanol 
-|effects = Helps the patient when used during surgery, may also decontaminate objects and surfaces that bear pathogens.
+|'''Sterilizine'''
+|1 part Anti-Toxin, 1 part Chlorine, 1 part Ethanol 
+|Helps the patient when used during surgery, may also decontaminate objects and surfaces that bear pathogens.
 |-
-|chemical = {{anchor|Synthi-flesh}}Synthi-flesh
-|formula = 1 part [[Clonexadone]], 5 parts Blood
-|effects = A tasty alternative to actual meat, allegedly used for surgery.
+|'''Synthi-flesh'''
+|1 part Clonexadone, 5 parts Blood
+|A tasty alternative to actual meat, allegedly used for surgery.
 |-
-|chemical = {{anchor|Thermite}}Thermite
-|formula =  1 part Aluminium, 1 part Iron, 1 part Oxygen
-|effects = A mixture that becomes extremely hot when ignited, and which can burn straight through walls when applied and ignited.
+|'''Thermite'''
+|1 part Aluminium, 1 part Iron, 1 part Oxygen
+|A mixture that becomes extremely hot when ignited, and which can burn straight through walls when applied and ignited.
 |-
-|chemical = {{anchor|Unstable Mutagen}}Unstable Mutagen
-|formula = 1 part Chlorine, 1 part Phosphorus, 1 part Radium
-|effects = Causes mutations when injected into living people or plants. High doses may be lethal, especially in humans. Only useful for Botany and Virology.
+|'''Unstable Mutagen'''
+|1 part Chlorine, 1 part Phosphorus, 1 part Radium
+|Causes mutations when injected into living people or plants. High doses may be lethal, especially in humans. Only useful for Botany and Virology.
 |-
-|chemical = {{anchor|Virus Food}} Virus Food
-|formula = 1 part Water, 1 part Milk
-|effects = A chemical which allows viruses and bacteria to quickly grow.
+|'''Virus Food'''
+|1 part Water, 1 part Milk
+|A chemical which allows viruses and bacteria to quickly grow.
 |-
-|chemical = {{anchor|Zombie Powder}}Zombie Powder
-|formula = 5 parts [[Sleeping Toxin]], 5 parts CarpoToxin, 5 parts Copper
-|effects = Paralyses people, and makes them appear dead to the most rudimentary of tests. Requires CarpoToxin, which must be harvested from Space Carp (Results in 2 units instead of 15).
+|'''Zombie Powder'''
+|5 parts Sleeping Toxin, 5 parts CarpoToxin, 5 parts Copper
+|Paralyses people, and makes them appear dead to the most rudimentary of tests. Requires CarpoToxin, which must be harvested from Space Carp (Results in 2 units instead of 15).
 |}
 
 [[http://i.imgur.com/CU7tZYU.png]]
@@ -402,5 +402,3 @@ These are either pure reactions that typically leave nothing remaining or other 
 
 == Beyond the Dispenser ==
 Just because it isn't found in the dispenser or the guide above doesn't mean you can't use it! Holy water, slime cores and plenty of other things can provide limitless fun for an enterprising and curious chemist.
-
-[[Category:Guides]]
