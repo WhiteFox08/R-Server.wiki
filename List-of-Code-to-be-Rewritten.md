@@ -11,6 +11,7 @@
 + ### Gas Mixtures Datums
 
 + ### Setup Preferences Preview Image
+    Have the image draw it's equipment based on the equipment on the job datum that the image represents instead of just hardcoded icon paths.
 
 + ### Powernets
 
