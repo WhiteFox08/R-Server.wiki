@@ -1,0 +1,1 @@
+nobody cares about the wiki, which is why this footer can exist.
