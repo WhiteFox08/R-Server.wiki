@@ -23,4 +23,4 @@
 
 -Those were things HG added -mrp
 
--Removed Ninja because I fixed that shit (mostly)
+-Removed Ninja because I fixed that shit (mostly) - Remie :3
