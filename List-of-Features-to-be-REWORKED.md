@@ -2,8 +2,6 @@
 
 + ### pAI
 
-+ ### Ninja
-
 + ### Telecomms machinery
 
 + ### NTSL
@@ -24,3 +22,5 @@
 -I removed virology and medbay from this list. ~aran
 
 -Those were things HG added -mrp
+
+-Removed Ninja because I fixed that shit (mostly)
