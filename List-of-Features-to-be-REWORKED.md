@@ -1,4 +1,5 @@
 + ### Telescience
+ haha RIP
 
 + ### pAI
 
@@ -7,9 +8,12 @@
 + ### NTSL
 
 + ### Mecha
+make them into mobs ffs
 
 + ### Cargo
     At least remove the QM job and add an extra cargo tech slot, or we should open extra QM job slots so people stop treating the QM as a head of staff
+
+how about you treat this as a head of staff 8======|D
 
 + ### Grab intent
 
@@ -17,7 +21,7 @@
 
 + ### Cult
 
-
++ ### Literally Everything
 
 -I removed virology and medbay from this list. ~aran
 
