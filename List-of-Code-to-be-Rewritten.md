@@ -25,3 +25,7 @@
 + ### Atmos Machinery
 
 + ### Spells
+
++ ### Camera Code
+A BUNCH of things don't work in pictures, and/or are horrifically broken. Camera Code uses the (largely) expensive over-the-top getFlatIcon() proc.
+My suggestion is for them to use the appearence objects, now that we have read access to those, it should make things like Maptext and Matrix rotations all work in pictures without hacks.
