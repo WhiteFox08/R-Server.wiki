@@ -1,10 +1,10 @@
 # TGSTATION 13 PROJECT WIKI
+## Guides
+- [[New Coder Guide - Common Variables and Functions|Common]]
+- [[Changelog Guide|Changelog-Guide]]
+- [tgui Guide](https://github.com/tgstation/-tg-station/tgui/README.md)
+- [[Thrilling MetaStation Page|MetaStation]]
 
+## Now for something completely different.
 ![ayy lmao](http://media.giphy.com/media/wz82m5Rg5Zra0/giphy.gif)
 
-[[Example Changelog Link|example-changelog]]
-
-[Adding images](https://help.github.com/articles/how-do-i-add-images-to-my-wiki)
-[Adding links](https://help.github.com/articles/how-do-i-add-links-to-my-wiki)
-
-[[Thrilling MetaStation Page|MetaStation]]
