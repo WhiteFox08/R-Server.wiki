@@ -8,14 +8,14 @@
 ## Common Functionality
 ### Common /obj/item variables and functions
 #### Variables
-| name          	| Item name                                                                                                                       	|
-|---------------	|---------------------------------------------------------------------------------------------------------------------------------	|
-| desc          	| Description                                                                                                                     	|
+| Variable Name 	| Description                                                                                                                         	|
+|---------------	|-------------------------------------------------------------------------------------------------------------------------------------	|
+| name          	| Item name                                                                                                                           	|
+| desc          	| Item description                                                                                                                    	|
 | icon          	| Icon file to use for **map/inventory** look                                                                                         	|
 | icon_state    	| Icon state name from icon file to use for **map/inventory** look                                                                    	|
 | lefthand_file 	| Icon file for **in hand** visual when held in left hand, same for righthand_file. Defaults to'icons/mob/inhands/items_lefthand.dmi' 	|
 | item_state    	| Icon state name from left/righthand_file to use for **in hand** visual when held                                                    	|
-
 #### Procs
 - **pickup**(mob/user) - Called when item is picked up.
 - **dropped**(mob/user) - Called when item is dropped. 
