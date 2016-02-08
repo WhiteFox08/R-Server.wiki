@@ -1,6 +1,7 @@
 # TGSTATION 13 PROJECT WIKI
 ## Guides
 - [[New Coder Guide - Common Variables and Functions|Common]]
+- [Contributing Guide](https://github.com/tgstation/-tg-station/blob/master/CONTRIBUTING.md)
 - [[Changelog Guide|Changelog-Guide]]
 - [tgui Guide](https://github.com/tgstation/-tg-station/tgui/README.md)
 - [[Thrilling MetaStation Page|MetaStation]]
