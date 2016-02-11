@@ -1,7 +1,7 @@
 # /tg/station wiki
 Welcome to the /tg/station wiki! Here we gather various documentation concerning the codebase.
 
-## "You are in a maze of twisty little passages, all alike..."
+### "You are in a maze of twisty little passages, all alike..."
 If you're looking for guides to jobs or gameplay, the [Forum Wiki](https://tgstation13.org/wiki/) may be the best place to go.
 
 If you're looking to report a player or talk to an admin, try [#supportbus](http://qchat.rizon.net/?channels=supportbus), the admin IRC channel.
