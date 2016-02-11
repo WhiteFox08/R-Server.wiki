@@ -1,9 +1,9 @@
-#New Coder Guide
 ## Important Types
-- **/obj/item** - Things you can pick up.
-- **/mob/living/carbon/human** - Humans
-- **/mob/living/simple_animal** - AI controlled critters. Not necessarily animals.
-- **/obj/machinery** - Machines
+
+/obj/item                 | Things you can pick up. |
+/obj/machinery            | Machinery in the world such as pipes, computers, and airlocks. |
+/mob/living/carbon/human  | Humans, Plasmamen, Lizards... Any humanoid (non-Xeno) mob. |
+/mob/living/simple_animal | Simple, (mostly) AI controlled critters. Pets, bots, and drones are included here. |
 
 ## Common Functionality
 ### Common /obj/item variables and functions
