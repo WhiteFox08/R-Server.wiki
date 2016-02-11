@@ -18,6 +18,7 @@ if(do_after(user,300))
     user << "Congratulations on standing still"
 ```
 - **is_mob**(A) - returns TRUE if A is a mob. You can find whole set of is_type helpers in [_DEFINES/is_helpers.dm](https://github.com/tgstation/-tg-station/blob/master/code/__DEFINES/is_helpers.dm)
+
 ### `/obj/item`(s)
 #### Common Variables
 | Variable Name  | Description                                                                                           |
@@ -29,6 +30,7 @@ if(do_after(user,300))
 | lefthand_file  | The icon file to use for the in-hand apperance (defaults to 'icons/mob/inhands/items_lefthand.dmi').  |
 | righthand_file | The icon file to use for the in-hand apperance (defaults to 'icons/mob/inhands/items_righthand.dmi'). |
 | item_state     | The icon state to be used for both the left and right hand in-hand icon files.                        |
+
 #### Common Procs
 | Proc Name/Signature                                                         | Called when...                                                                                        |
 |-----------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
