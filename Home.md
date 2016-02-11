@@ -7,6 +7,7 @@
 - [[Solving GC Issues|GC Issues]]
 
 ## Mapping Guides
+- [[Guide to Mapping|Guide-to-Mapping]]
 - [[Map Merger Guide|Map Merger]]
 - [[Thrilling MetaStation Page|MetaStation]]
 
