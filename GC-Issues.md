@@ -9,8 +9,8 @@ This is great, because it means that `Destroy()` will have been called before it
 so the only references you'll find will be the ones preventing the object from `qdel()`ing gracefully.
 
 If you have a datum or something you are not destroying directly (say via the singulo),
-the second tool is `QDEL_HINT_FINDREFERENCE`. You can return this in `Destroy()` (where you would normally `return ..()`),
-to print a list of references once it eneters the GC queue.
+the next tool is `QDEL_HINT_FINDREFERENCE`. You can return this in `Destroy()` (where you would normally `return ..()`),
+to print a list of references once it enters the GC queue.
 
 Finally is a verb, `Show qdel() Log`, which shows the deletion log that the garbage subsystem keeps. This is helpful if you are having race conditions or need to review the order of deletions.
 
