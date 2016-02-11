@@ -20,14 +20,16 @@
 | righthand_file | The icon file to use for the in-hand apperance (defaults to 'icons/mob/inhands/items_righthand.dmi'). |
 | item_state     | The icon state to be used for both the left and right hand in-hand icon files.                        |
 
-- **pickup**(mob/user) - Called when item is picked up.
-- **dropped**(mob/user) - Called when item is dropped. 
-- **afterattack**(atom/target, mob/user, proximity_flag, click_parameters) - Called after clicking target with item inhand. proximity_flag is TRUE when the user is adjacent to the target. Will **not** be called if attackedby returns TRUE.
-- **attackedby**(obj/item/I, mob/user, click_parameters) - Called when the item is attacked by item I.
-- **attack**(mob/living/M, mob/living/user, def_zone) - Called when mob M is clicked with item in hand. Including ..() here is important.
-- **attack_hand**(mob/user) - Called when the item is clicked with empty hand.
-- **attack_self**(mob/user) - Called when the item is clicked/activated in users hand.
-- **equipped**(slot) - called when item is equipped, slot is the new location.
+| Proc Name/Signature                                                         | Called when...                                                                                        |
+|-----------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
+| pickup(mob/living/user)                                                     | ...a mob picks up an item.                                                                            |
+| dropped(mob/living/user)                                                    | ...a mob drops an item.                                                                               |
+| equipped(mob/living/user, slot)                                             | ...a mob equips an item to an inventory slot (note that hands count as slots).                        |
+| attack_self(mob/living/user)                                                | ...a mob activates an item/clicks on it in their inventory.                                           |
+| attack_hand(mob/living/user)                                                | ...a mob clicks something with an empty hand.                                                         |
+| attackedby(obj/item/I, mob/user, click_parameters)                          | ...something is attacked with item `I`.                                                               |
+| attack(atom/target, mob/living/user, def_zone)                              | ...`src` is used to attack (click on while holding) `target`.                                         |
+| afterattack(atom/target, mob/living/user, proximity_flag, click_parameters) | ...`target` is attacked with `src`. `proximity_flag` is `TRUE` when the user is adjacent to `target`. |
 
 ### Common Helpers
 - **get_turf**(atom/A) - Returns the turf A is ulitmately located in. Use this instead of A.loc in most situations to avoid issues with containers.
