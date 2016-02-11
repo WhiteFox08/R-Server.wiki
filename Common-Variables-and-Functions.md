@@ -1,13 +1,14 @@
 ## Important Types
 
-| Path                      | Description                                                                        |
-|---------------------------|------------------------------------------------------------------------------------|
-| /obj/item                 | Anything you can pick up and hold.                                                 |
-| /obj/machinery            | Machines in the world, such as computers, pipes, and airlocks.                     |
-| /mob/living/carbon/human  | Humans, Plasmamen, Lizards... Any humanoid (non-Xeno) mob.                         |
-| /mob/living/simple_animal | Simple, (mostly) AI controlled critters. Pets, bots, and drones are included here. |
-|                           |                                                                                    |
-|                           |                                                                                    |
+| Path                      | Description                                                                         |
+|---------------------------|-------------------------------------------------------------------------------------|
+| /obj/item                 | Anything you can pick up and hold.                                                  |
+| /obj/item/weapon          | The vast majority of items: generally speaking anything you can smack someone with. |
+| /obj/structure            | Inert structures in the world, like girders and machine frames and crates/lockers.  |
+| /obj/machinery            | Machines in the world, such as computers, pipes, and airlocks.                      |
+| /mob/living/carbon/human  | Humans, Plasmamen, Lizards... Any humanoid (non-Xeno) mob.                          |
+| /mob/living/simple_animal | Simple, (mostly) AI controlled critters. Pets, bots, and drones are included here.  |
+| /turf/simulated           | Any floor or wall with atmospherics simulation. What makes up the station.          |
 
 ## Common Functionality
 ### Common /obj/item variables and functions
