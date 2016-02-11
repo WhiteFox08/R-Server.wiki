@@ -1,11 +1,7 @@
-Map Merger
-----------
+#### Before We Begin
+It is important that you learn the [[Map Merger]] before you make any map edits. Trust me, its important.
 
-It is important that you use the tools before commiting any changes to a map. See [[Map Merger|Map Merger]] for how.
-
-Meta's Guide to Enthusiast Mapping
-----------------------------------
-
+## Meta's Guide to Enthusiast Mapping
 **Written for those with any or no idea of how to use the map-maker.**
 
 I have no idea how experienced anyone reading this is, so I'll start from the top and try to assume little. First, you need to get yourself a copy of all the files for editing. To do this, go [here](https://github.com/tgstation/-tg-station) and click the ZIP button next to clone this in windows. You won't be able to push to the GitHub repo or anything, but that's complicated and something you can get round to later. Once the .zip downloads, extract it wherever.
