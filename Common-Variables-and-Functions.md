@@ -1,9 +1,13 @@
 ## Important Types
 
-/obj/item                 | Things you can pick up. |
-/obj/machinery            | Machinery in the world such as pipes, computers, and airlocks. |
-/mob/living/carbon/human  | Humans, Plasmamen, Lizards... Any humanoid (non-Xeno) mob. |
-/mob/living/simple_animal | Simple, (mostly) AI controlled critters. Pets, bots, and drones are included here. |
+| Path                      | Description                                                                        |
+|---------------------------|------------------------------------------------------------------------------------|
+| /obj/item                 | Anything you can pick up and hold.                                                 |
+| /obj/machinery            | Machines in the world, such as computers, pipes, and airlocks.                     |
+| /mob/living/carbon/human  | Humans, Plasmamen, Lizards... Any humanoid (non-Xeno) mob.                         |
+| /mob/living/simple_animal | Simple, (mostly) AI controlled critters. Pets, bots, and drones are included here. |
+|                           |                                                                                    |
+|                           |                                                                                    |
 
 ## Common Functionality
 ### Common /obj/item variables and functions
