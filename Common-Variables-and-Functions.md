@@ -3,25 +3,23 @@
 | Path                      | Description                                                                         |
 |---------------------------|-------------------------------------------------------------------------------------|
 | /obj/item                 | Anything you can pick up and hold.                                                  |
-| /obj/item/weapon          | The vast majority of items: generally speaking anything you can smack someone with. |
 | /obj/structure            | Inert structures in the world, like girders and machine frames and crates/lockers.  |
 | /obj/machinery            | Machines in the world, such as computers, pipes, and airlocks.                      |
 | /mob/living/carbon/human  | Humans, Plasmamen, Lizards... Any humanoid (non-Xeno) mob.                          |
 | /mob/living/simple_animal | Simple, (mostly) AI controlled critters. Pets, bots, and drones are included here.  |
 | /turf/simulated           | Any floor or wall with atmospherics simulation. What makes up the station.          |
 
-## Common Functionality
-### Common /obj/item variables and functions
-#### Variables
-| Variable Name 	| Description                                                                                                                         	|
-|---------------	|-------------------------------------------------------------------------------------------------------------------------------------	|
-| name          	| Item name                                                                                                                           	|
-| desc          	| Item description                                                                                                                    	|
-| icon          	| Icon file to use for **map/inventory** look                                                                                         	|
-| icon_state    	| Icon state name from icon file to use for **map/inventory** look                                                                    	|
-| lefthand_file 	| Icon file for **in hand** visual when held in left hand, same for righthand_file. Defaults to'icons/mob/inhands/items_lefthand.dmi' 	|
-| item_state    	| Icon state name from left/righthand_file to use for **in hand** visual when held                                                    	|
-#### Procs
+## Common Variables and Procs
+| Variable Name  | Description                                                                                           |
+|----------------|-------------------------------------------------------------------------------------------------------|
+| name           | The name that appears in the world (and on mouseover if no description is defined).                   |
+| desc           | Flavor text which appears on mouseover and on examine.                                                |
+| icon           | The icon file to use for the map/inventory appearance of an atom.                                     |
+| icon_state     | The icon state name to be used (if the `icon` file has multiple).                                     |
+| lefthand_file  | The icon file to use for the in-hand apperance (defaults to 'icons/mob/inhands/items_lefthand.dmi').  |
+| righthand_file | The icon file to use for the in-hand apperance (defaults to 'icons/mob/inhands/items_righthand.dmi'). |
+| item_state     | The icon state to be used for both the left and right hand in-hand icon files.                        |
+
 - **pickup**(mob/user) - Called when item is picked up.
 - **dropped**(mob/user) - Called when item is dropped. 
 - **afterattack**(atom/target, mob/user, proximity_flag, click_parameters) - Called after clicking target with item inhand. proximity_flag is TRUE when the user is adjacent to the target. Will **not** be called if attackedby returns TRUE.
