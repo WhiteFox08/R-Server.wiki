@@ -1,16 +1,23 @@
-# TGSTATION 13 PROJECT WIKI
+# /tg/station wiki
+Welcome to the /tg/station wiki! Here various documentation concerning the project is gathered (or at least linked to).
+
 ## Code Guides
-- [[New Coder Guide - Common Variables and Functions|Common]]
-- [Contributing Guide](https://github.com/tgstation/-tg-station/blob/master/CONTRIBUTING.md)
-- [[Changelog Guide|Changelog-Guide]]
-- [tgui Guide](https://github.com/tgstation/-tg-station/blob/master/tgui/README.md)
-- [[Solving GC Issues|GC Issues]]
+A number of documents concerning coding for /tg/station:
+- For new coders: [[Common Variables and Functions|Common]]
+- For any PR: [Contribution/Style Guide](https://github.com/tgstation/-tg-station/blob/master/CONTRIBUTING.md)
+- To document your changes: [[Changelog Guide|Changelog-Guide]]
+- For your UI needs: [tgui Guide](https://github.com/tgstation/-tg-station/blob/master/tgui/README.md)
+- For those `qdel()` problems: [[Solving GC Issues|GC Issues]]
 
 ## Mapping Guides
-- [[Guide to Mapping|Guide-to-Mapping]]
-- [[Map Merger Guide|Map Merger]]
+All things mapping:
+- Metacide's [[Guide to Mapping|Guide-to-Mapping]]
+- How not to make a mess: [[Map Merger Guide|Map Merger]]
+
+## Maps
+The various maps of the /tg/ codebase:
 - [[Thrilling MetaStation Page|MetaStation]]
 
-## Now for something completely different.
+### ...and now for something completely different...
 ![ayy lmao](http://media.giphy.com/media/wz82m5Rg5Zra0/giphy.gif)
 
