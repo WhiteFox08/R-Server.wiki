@@ -1,7 +1,7 @@
 Map Merger
 ----------
 
-It is important that you use the [Map Merger](Map_Merger "wikilink") tools before commiting any changes to a map. See [here](Map_Merger "wikilink") for how.
+It is important that you use the tools before commiting any changes to a map. See [[Map Merger|Map Merger]] for how.
 
 Meta's Guide to Enthusiast Mapping
 ----------------------------------
@@ -13,6 +13,7 @@ I have no idea how experienced anyone reading this is, so I'll start from the to
 So now you have your folder with the latest code in, and a zip backup to go back to if you break everything. In the master folder, you'll see "tgstation.dme". You want to open this with Dream Maker a program that'll be in your BYOND folder. Set Dream Maker as the default program for opening .dme files, if it isn't already. When you open it, you'll see a two tabs on the left: file, and object. In the file tab, open **maps**, and then open 'tgstation.2.1.2.dmm', or whatever the current map version is called. You'll then get something looking a bit like this:
 
 <img src="https://tgstation13.org/wiki//images/d/d3/Dreammakermap.png" title="fig:Dreammakermap.png" alt="Dreammakermap.png" width="400" />
+
 Switch from the **files** tab to the **objects** tab, and you'll see **area**, **mob**, **objects**, and **turf**. These are the four primary 'layers' that you can see in the editor. You can toggle their visability and interactivity on and off using the `layers` dropdown. I'd advise copying this map, and renaming it to, say, teststation.dmm. Perhaps delete most or all of the default station, and build on the now-empty z-level, wherever you like. To build stuff, use the object tree on the left of the UI to select things, then click to place them. A handy tip is that control-clicking places an object on top of others, instead of replacing them. You can have multiple maps open at once - I usually have the default /tg/station map and mine open, and can then shamelessly copy-paste things far more easily. Also, finding stuff in the object tree can be tedious as hell - right click something you see and you can see its path in the tree - obj/structure/closet/etc. This will help you find things. From this point on, really, you can begin mapping proper.
 
 You can select areas to copy/paste/delete, or enter add or fill mode when placing objects. Basically just click around all the menus and you'll work out how they work, more or less. **Options&gt;Zoom** allows you to zoom out to 50% to see more stuff. Use layers to select which of area, objects and turf you want to edit. If you actually want to be able to see anything, I'd deselect area, and tick 'only show selectable layers'.
@@ -24,9 +25,11 @@ So now we get to the basics of making a functioning room. First of all, you'll n
 To rename an area or APC, you need to right click it, and select EDIT. This will give you a menu showing you all of its changeable variables. Name is what you'll want to change. You'll see a hell of a lot of other things you can change, too. Any that aren't defaults are in BOLD. The menu will look something like this:
 
 <img src="https://tgstation13.org/wiki//images/e/ed/Editinstance.png" title="fig:Editinstance.png" alt="Editinstance.png" width="200" />
+
 As you can see, cell type and dir are both in bold. Cell type defines how much power the APC can hold, you'll want to set this nice and high as you don't have any sort of generator yet - 10,000 ought to do. Dir defines the direction the APC is in with regards to the cell it occupies. Basically, 1 means it is above the cell you place it in, 2 is below, 4 is to the right and 8 to the left:
 
 <img src="https://tgstation13.org/wiki//images/a/a5/Directions.png" title="fig:Directions.png" alt="Directions.png" width="200" />
+
 Note that with APCs, `dir` is the only variable controlling their position. Other objects have their positions defined by `pixel\_x` and `pixel\_y` - this changes where APCs appear in the editor, but once ingame they snap to whatever the **dir** variable says. Other things, like signs on walls, will only take notice of the pixel variables and not necessarily dir. In a normal power system, you'd connect the APC up to all the others and the station's generator via SMES cells, but we'll do that later. For now you have a basic room that is powered and starts with enough air to breathe happily. You can put an air canister in if you think you'll consume all the oxygen, or somesuch.
 
 **<u>Important Note:</u>** There are `nudge\_x` and `nudge\_y` variables in the editor, as well as various z-axis variables. Don't ever change these, they're not used in SS13 and break things.
@@ -35,7 +38,7 @@ To be able to actually spawn into a room, you'll want to place spawners. You'll 
 
 To actually play your map and be able to screw around in it as an admin, you'll have to compile it. First, make sure the file tree (on the left like the object tree, click the file tab) is open, and go to maps. Make sure the only one ticked is your own. Then click Build&gt;Compile from the top, and wait for it to finish. This will give you a something like "tgstation.dmb" in the folder containing bot, code, config, maps, etc. Whilst here, quickly go into config, and open 'admins.txt'. Replace everything in there with:
 
-"<yourbyondname> = Game Master", filling in your BYOND name.
+"\<yourbyondname\> = Game Master", filling in your BYOND name.
 
 This will make you an admin, which is very helpful for tinkering ingame. Now to actually boot up a server so you can run your map! Find 'Dream Daemon' (has a big green icon) in your BYOND folder, and click the 'File' dropdown at the bottom. Select your "tgstation.dmb". Select a port if you want, put security on safe, and visibility to invisible, for now. Click start to start the server, which will take a little while. You can then connect to it through BYOND by putting in either your external IP, shown in Dream Daemon, if that port is correctly forwarded. Otherwise use your internal IP, 192.168.x.x, where x is whatever. If you don't know this, ask and I can help. Once in, go to the admin tab and click 'start game'. By joining after the start, you'll spawn at the late spawn you made, and, being an admin, will be able to make stuff, delete stuff, and other handy admin things (like causing massive explosions).
 
@@ -194,7 +197,9 @@ Room Structure
 
 Access to doors is handled by req\_access values. There are four when editing a door - req\_access, req\_access\_txt, req\_one\_access, and req\_one\_access\_txt. The one's we're concerned with are **req\_access\_txt** and **req\_one\_access\_txt**.
 
-<img src="https://tgstation13.org/wiki//images/b/b8/DoorAccessImage1.png" title="fig:DoorAccessImage1.png" alt="DoorAccessImage1.png" width="300" /> This image shows a door on the Arrivals shuttle - since it's a public door, the access is set to "0", as everyone should be able to open it. If we look at the Brig front door, we would set the access to 63, because that's the value for Security front doors - accessible by Security positions, but no one else.
+<img src="https://tgstation13.org/wiki//images/b/b8/DoorAccessImage1.png" title="fig:DoorAccessImage1.png" alt="DoorAccessImage1.png" width="300" /> 
+
+This image shows a door on the Arrivals shuttle - since it's a public door, the access is set to "0", as everyone should be able to open it. If we look at the Brig front door, we would set the access to 63, because that's the value for Security front doors - accessible by Security positions, but no one else.
 
 Multiple accesses to doors are handled by adding a semicolon (with no spaces) between access values (eg. "28;31" is for Kitchen and Cargo access). This might seem worthless, but it's useful for small maps, where jobs might need to share access due to cramped spaces.
 
