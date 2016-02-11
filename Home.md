@@ -1,22 +1,9 @@
 # /tg/station wiki
 Welcome to the /tg/station wiki! Here various documentation concerning the project is gathered (or at least linked to).
 
-## Code Guides
-A number of documents concerning coding for /tg/station:
-- For new coders: [[Common Variables and Functions]]
-- For any PR: [Contribution/Style Guide](https://github.com/tgstation/-tg-station/blob/master/CONTRIBUTING.md)
-- To document your changes: [[Changelogs]]
-- For your UI needs: [tgui Guide](https://github.com/tgstation/-tg-station/blob/master/tgui/README.md)
-- For those `qdel()` problems: [[GC Issues]]
+Because you are here, we assume you would like to contribute to the project in some way. Pick one of the topics in the sidebar to begin.
 
-## Mapping Guides
-All things mapping:
-- Metacide's [[Guide to Mapping|Guide-to-Mapping]]
-- How not to make a mess: [[Map Merger Guide|Map Merger]]
-
-## Maps
-The various maps of the /tg/ codebase:
-- [[Thrilling MetaStation Page|MetaStation]]
+And remember, its just spessmen!
 
 ### ...and now for something completely different...
 ![ayy lmao](http://media.giphy.com/media/wz82m5Rg5Zra0/giphy.gif)
