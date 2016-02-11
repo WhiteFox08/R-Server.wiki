@@ -1,18 +1,20 @@
 You can add a changelog by using the following template in the body of your pull request:
+
 ```
-:cl: YourName
+:cl: name
 prefix: text
 prefix: text
 prefix: text
 /:cl:
 ```
 
-If you omit your name, your Github name will be used.  Once your PR is merged, a new commit will automatically be added to modify the changelog.
+If you omit `name`, your Github username will be used instead.
+Once your PR is merged, a bot will automatically generate the changelog for you.
 
-Valid prefixes:
-- ![rscadd](https://github.com/tgstation/-tg-station/blob/master/html/tick-circle.png) `rscadd` (or `add`)
-- ![rscdel](https://github.com/tgstation/-tg-station/blob/master/html/cross-circle.png) `rscdel` (or `del`)
-- ![bugfix](https://github.com/tgstation/-tg-station/blob/master/html/bug-minus.png) `bugfix` (or `fix` or `fixes`)
+Valid prefixes are:
+- ![rscadd](https://github.com/tgstation/-tg-station/blob/master/html/tick-circle.png) `add` (or `rscadd`)
+- ![rscdel](https://github.com/tgstation/-tg-station/blob/master/html/cross-circle.png) `del` (or `rscdel`)
+- ![bugfix](https://github.com/tgstation/-tg-station/blob/master/html/bug-minus.png) `fix` (or `fixs` or `bugfix`)
 - ![wip](https://github.com/tgstation/-tg-station/blob/master/html/hard-hat-exclamation.png) `wip`
 - ![tweak](https://github.com/tgstation/-tg-station/blob/master/html/wrench-screwdriver.png) `tweak`
 - ![soundadd](https://github.com/tgstation/-tg-station/blob/master/html/music-plus.png) `soundadd`
