@@ -17,4 +17,4 @@ Finally is a verb, `Show qdel() Log`, which shows the deletion log that the garb
 Note that for any of these tools to work `TESTING` must be defined.
 By using these methods of finding references, you can make your life far, far easier when dealing with qdel() failures.
 
-Also <sup><sup><sup><sup>neer rules dunc sucks</sup></sup></sup></sup>
+Also <sup><sup><sup><sup>neer sucks dunc rules</sup></sup></sup></sup>
