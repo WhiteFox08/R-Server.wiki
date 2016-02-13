@@ -14,14 +14,14 @@ Multiple blocks can be entered, to logically split changes up or to credit multi
 Once your PR is merged, a bot will automatically generate the changelog for you.
 
 Valid prefixes are:
-- ![rscadd](https://github.com/tgstation/-tg-station/blob/master/html/tick-circle.png) `add` (or `rscadd`)
-- ![rscdel](https://github.com/tgstation/-tg-station/blob/master/html/cross-circle.png) `del` (or `rscdel`)
-- ![bugfix](https://github.com/tgstation/-tg-station/blob/master/html/bug-minus.png) `fix` (or `fixs` or `bugfix`)
+- ![add](https://github.com/tgstation/-tg-station/blob/master/html/tick-circle.png) `add` (or `rscadd`)
+- ![del](https://github.com/tgstation/-tg-station/blob/master/html/cross-circle.png) `del` (or `rscdel`)
+- ![fix](https://github.com/tgstation/-tg-station/blob/master/html/bug-minus.png) `fix` (or `fixes` or `bugfix`)
 - ![wip](https://github.com/tgstation/-tg-station/blob/master/html/hard-hat-exclamation.png) `wip`
 - ![tweak](https://github.com/tgstation/-tg-station/blob/master/html/wrench-screwdriver.png) `tweak`
+- ![experiment](https://github.com/tgstation/-tg-station/blob/master/html/burn-exclamation.png) `experiment`
+- ![spellcheck](https://github.com/tgstation/-tg-station/blob/master/html/spell-check.png) `spellcheck`
 - ![soundadd](https://github.com/tgstation/-tg-station/blob/master/html/music-plus.png) `soundadd`
 - ![sounddel](https://github.com/tgstation/-tg-station/blob/master/html/music-minus.png) `sounddel`
 - ![imageadd](https://github.com/tgstation/-tg-station/blob/master/html/image-plus.png) `imageadd`
 - ![imagedel](https://github.com/tgstation/-tg-station/blob/master/html/image-minus.png) `imagedel`
-- ![spellcheck](https://github.com/tgstation/-tg-station/blob/master/html/spell-check.png) `spellcheck`
-- ![experiment](https://github.com/tgstation/-tg-station/blob/master/html/burn-exclamation.png) `experiment`
