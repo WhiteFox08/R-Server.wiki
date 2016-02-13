@@ -1,4 +1,4 @@
-You can add a changelog by using the following template in the body of your pull request:
+You can add changelog entries by using the following template in the body of your pull request:
 
 ```
 :cl: name
@@ -9,6 +9,8 @@ prefix: text
 ```
 
 If you omit `name`, your Github username will be used instead.
+
+Multiple blocks can be entered, to logically split changes up or to credit multiple authors.
 Once your PR is merged, a bot will automatically generate the changelog for you.
 
 Valid prefixes are:
