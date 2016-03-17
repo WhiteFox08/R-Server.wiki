@@ -1,1 +1,1 @@
-This wiki is licensed under the [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/) license. Honk.
+This wiki is licensed under the [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/) license. Honk. Yet it's also a containment page for the newest breed of autism.
